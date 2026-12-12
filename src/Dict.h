@@ -62,8 +62,18 @@ class Dict {
 
         // записать
         template <typename T>
+        bool set(const T& v) {
+            return _di->set(_id, v);
+        }
+        template <typename T>
         void operator=(const T& v) {
             _di->set(_id, v);
+        }
+
+        // обновить
+        template <typename T>
+        bool update(const T& v) {
+            return _di->update(_id, v);
         }
 
         // удалить
