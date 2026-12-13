@@ -77,7 +77,7 @@ class Dict {
         }
 
         // вызвать сигнал изменения
-        void change() {
+        void change() const {
             _di->change(_id);
         }
 
