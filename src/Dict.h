@@ -76,6 +76,11 @@ class Dict {
             return _di->update(_id, v);
         }
 
+        // вызвать сигнал изменения
+        void change() {
+            _di->change(_id);
+        }
+
         // удалить
         bool remove() {
             return _di->remove(_id);
